@@ -1,0 +1,140 @@
+1
+00:00:00,000 --> 00:00:01,170
+Someone was asking,
+
+2
+00:00:01,170 --> 00:00:03,080
+“If vibe coding is so powerful,
+
+3
+00:00:03,080 --> 00:00:05,020
+why aren’t vibe coders building
+
+4
+00:00:05,020 --> 00:00:06,140
+operating systems,
+
+5
+00:00:06,140 --> 00:00:08,090
+compilers, and databases?”
+
+6
+00:00:08,900 --> 00:00:09,570
+Bro,
+
+7
+00:00:09,570 --> 00:00:10,410
+I just cooked this
+
+8
+00:00:10,410 --> 00:00:11,630
+brand-new operating system
+
+9
+00:00:11,630 --> 00:00:12,850
+in 10 minutes.
+
+10
+00:00:13,250 --> 00:00:14,930
+Astra OS.
+
+11
+00:00:15,210 --> 00:00:16,220
+Purely vibe-coded
+
+12
+00:00:16,220 --> 00:00:18,790
+with GPT-6.3 Astra.
+
+13
+00:00:19,230 --> 00:00:20,830
+Is it better than Windows and Linux?
+
+14
+00:00:21,040 --> 00:00:21,960
+Obviously.
+
+15
+00:00:22,270 --> 00:00:23,770
+Windows takes gigabytes.
+
+16
+00:00:23,770 --> 00:00:25,330
+Linux takes a personality.
+
+17
+00:00:25,570 --> 00:00:27,810
+Mine takes one HTML file.
+
+18
+00:00:28,270 --> 00:00:29,470
+We’ve got a file manager,
+
+19
+00:00:29,470 --> 00:00:31,310
+notes, calculator, calendar,
+
+20
+00:00:31,310 --> 00:00:32,670
+music, gallery,
+
+21
+00:00:32,670 --> 00:00:34,540
+even a browser called Navigator.
+
+22
+00:00:34,950 --> 00:00:35,940
+Multitasking?
+
+23
+00:00:35,940 --> 00:00:36,680
+Window snapping?
+
+24
+00:00:36,680 --> 00:00:37,550
+Dark mode?
+
+25
+00:00:37,550 --> 00:00:38,530
+Of course.
+
+26
+00:00:38,740 --> 00:00:39,930
+I even added a terminal
+
+27
+00:00:39,930 --> 00:00:41,490
+so Linux users feel at home.
+
+28
+00:00:41,890 --> 00:00:43,080
+And before you ask,
+
+29
+00:00:43,280 --> 00:00:44,480
+“What happens if you close
+
+30
+00:00:44,480 --> 00:00:45,820
+the browser tab?”
+
+31
+00:00:46,330 --> 00:00:47,020
+Pause.
+
+32
+00:00:47,650 --> 00:00:48,600
+That’s how you shut down
+
+33
+00:00:48,600 --> 00:00:49,680
+the operating system.
+
+34
+00:00:50,130 --> 00:00:52,000
+Anyway, compiler tomorrow.
+
+35
+00:00:52,130 --> 00:00:53,220
+Database after lunch.
+
