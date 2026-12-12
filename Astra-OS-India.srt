@@ -1,0 +1,132 @@
+1
+00:00:00,053 --> 00:00:01,564
+Someone was asking,
+
+2
+00:00:01,564 --> 00:00:03,658
+“If vibe coding is so powerful,
+
+3
+00:00:03,658 --> 00:00:05,300
+why aren’t vibe coders building
+
+4
+00:00:05,300 --> 00:00:06,484
+operating systems,
+
+5
+00:00:06,484 --> 00:00:08,279
+compilers, and databases?”
+
+6
+00:00:08,658 --> 00:00:10,061
+I just cooked this
+
+7
+00:00:10,061 --> 00:00:11,382
+in 10 minutes.
+
+8
+00:00:11,382 --> 00:00:12,873
+Astra OS.
+
+9
+00:00:12,873 --> 00:00:14,144
+Purely vibe-coded
+
+10
+00:00:14,144 --> 00:00:16,645
+with GPT-6.3 Astra.
+
+11
+00:00:16,645 --> 00:00:19,172
+Is it better than Windows and Linux?
+
+12
+00:00:19,795 --> 00:00:20,945
+Obviously.
+
+13
+00:00:21,298 --> 00:00:23,174
+Windows takes gigabytes.
+
+14
+00:00:23,174 --> 00:00:24,393
+Linux takes…
+
+15
+00:00:24,393 --> 00:00:25,523
+a personality.
+
+16
+00:00:25,816 --> 00:00:28,737
+Mine takes one HTML file.
+
+17
+00:00:28,970 --> 00:00:30,754
+We’ve got a file manager,
+
+18
+00:00:30,754 --> 00:00:33,073
+notes, calculator, calendar,
+
+19
+00:00:33,073 --> 00:00:34,577
+music, gallery,
+
+20
+00:00:34,577 --> 00:00:37,042
+even a browser called Navigator.
+
+21
+00:00:37,042 --> 00:00:38,308
+Multitasking?
+
+22
+00:00:38,308 --> 00:00:39,559
+Window snapping?
+
+23
+00:00:39,792 --> 00:00:41,062
+Dark mode?
+
+24
+00:00:41,062 --> 00:00:42,307
+Of course.
+
+25
+00:00:42,307 --> 00:00:44,317
+I even added a terminal
+
+26
+00:00:44,317 --> 00:00:46,485
+so Linux users feel at home.
+
+27
+00:00:46,788 --> 00:00:48,480
+And before you ask,
+
+28
+00:00:48,480 --> 00:00:49,978
+“What happens if you close
+
+29
+00:00:49,978 --> 00:00:51,139
+the browser tab?”
+
+30
+00:00:51,952 --> 00:00:53,368
+That’s how you shut down
+
+31
+00:00:53,368 --> 00:00:54,854
+the operating system.
+
+32
+00:00:55,307 --> 00:00:57,292
+Anyway… compiler tomorrow.
+
+33
+00:00:57,535 --> 00:00:59,268
+Database after lunch.
+
